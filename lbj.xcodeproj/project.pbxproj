@@ -7,10 +7,30 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		9FB306682EAD280000F1FC13 /* lbj.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = lbj.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F98CBB92EB6396A00DF518A /* lbj.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = lbj.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		9F98CB562EB4F34700DF518A /* 音樂 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "音樂";
+			sourceTree = "<group>";
+		};
+		9F98CB592EB4F39000DF518A /* 功能 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "功能";
+			sourceTree = "<group>";
+		};
+		9F98CB5A2EB4F3AC00DF518A /* 頁面 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "頁面";
+			sourceTree = "<group>";
+		};
+		9F98CB5B2EB4F3C100DF518A /* 文本 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "文本";
+			sourceTree = "<group>";
+		};
 		9FB3066A2EAD280000F1FC13 /* lbj */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = lbj;
@@ -33,16 +53,12 @@
 			isa = PBXGroup;
 			children = (
 				9FB3066A2EAD280000F1FC13 /* lbj */,
-				9FB306692EAD280000F1FC13 /* Products */,
+				9F98CB562EB4F34700DF518A /* 音樂 */,
+				9F98CB592EB4F39000DF518A /* 功能 */,
+				9F98CB5A2EB4F3AC00DF518A /* 頁面 */,
+				9F98CB5B2EB4F3C100DF518A /* 文本 */,
+				9F98CBB92EB6396A00DF518A /* lbj.app */,
 			);
-			sourceTree = "<group>";
-		};
-		9FB306692EAD280000F1FC13 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				9FB306682EAD280000F1FC13 /* lbj.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -61,13 +77,17 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				9F98CB562EB4F34700DF518A /* 音樂 */,
+				9F98CB592EB4F39000DF518A /* 功能 */,
+				9F98CB5A2EB4F3AC00DF518A /* 頁面 */,
+				9F98CB5B2EB4F3C100DF518A /* 文本 */,
 				9FB3066A2EAD280000F1FC13 /* lbj */,
 			);
 			name = lbj;
 			packageProductDependencies = (
 			);
 			productName = lbj;
-			productReference = 9FB306682EAD280000F1FC13 /* lbj.app */;
+			productReference = 9F98CBB92EB6396A00DF518A /* lbj.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +115,7 @@
 			mainGroup = 9FB3065F2EAD280000F1FC13;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 9FB306692EAD280000F1FC13 /* Products */;
+			productRefGroup = 9FB3065F2EAD280000F1FC13;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (

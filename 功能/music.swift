@@ -4,11 +4,10 @@ struct music: View {
     var onBack: (() -> Void)?
     @StateObject private var audioManager = AudioManager()
     
-    let videos = [
-        "ZxF3eIWIEeg", "3UzTlNnt3l4", "XTi6EprPfv4", "17PC17BVVdA",
-        "gkW25hQcOe8", "kaqLAKh35Ks", "egAHniCboNQ", "zeJVR3jQStY",
-        "BpymDgYz8mU", "SKbutknpQ_I", "BSi88nRijoA", "4XuoMAGylqM",
-        "F1v97Y6z0o0"
+    let musics = [
+        " アイドル新鋭隊", "モア！ジャンプ！モア！", "心予報", "少女レイ",
+        "地球最後の告白を ", "ももいろの鍵", "JUMPING OVER!", "FUN!",
+        "キラー", 
     ]
     
     @State private var clovers: [Clover] = []
@@ -93,24 +92,15 @@ struct music: View {
                         .padding(.top, 40)
                         .shadow(color: .black.opacity(0.2), radius: 3, y: 2)
                     
-                    HStack(spacing: 12) {
-                        ForEach(0..<4) { _ in
-                            
-                        }
-                    }
+                    VStack(spacing: 12) {
+                        ForEach(musics, id: \.self) { song in
+                            mbuttons(id: song) {
+                                audioManager.playBGM(named: "\(song)")
+                            }
+                        }                    }
                     .padding(.bottom, 10)
                     
-                    ForEach(videos, id: \.self) { id in
-                        WebView(urlString: "https://www.youtube.com/embed/\(id)?playsinline=1")
-                            .frame(height: 205)
-                            .cornerRadius(15)
-                            .shadow(color: .black.opacity(0.3), radius: 6, y: 4)
-                            .padding(.horizontal)
-                            .overlay(
-                                RoundedRectangle(cornerRadius: 15)
-                                    .stroke(Color.white.opacity(0.4), lineWidth: 1)
-                            )
-                    }
+                 
                     
                     Spacer()
                 }
@@ -181,6 +171,32 @@ struct CloverShape: Shape {
         path.addQuadCurve(to: stemEnd, control: stemControl)
         
         return path
+    }
+}
+struct mbuttons: View {
+    let id: String
+    var onPlay: () -> Void
+
+    var body: some View {
+        Button(action: onPlay) {
+            HStack {
+                Image(systemName: "music.note")
+                    .font(.system(size: 28))
+                    .foregroundColor(.white)
+                    .padding(.leading, 20)
+                Text("播放歌曲：\(id)")
+                    .font(.system(size: 20, weight: .bold, design: .rounded))
+                    .foregroundColor(.white)
+                    .padding(.trailing, 20)
+                Spacer()
+            }
+            .frame(height: 80)
+            .frame(maxWidth: .infinity)
+            .background(Color(red: 63/255, green: 132/255, blue: 177/255).opacity(0.8))
+            .cornerRadius(20)
+            .shadow(radius: 10)
+            .padding(.horizontal, 16)
+        }
     }
 }
 
